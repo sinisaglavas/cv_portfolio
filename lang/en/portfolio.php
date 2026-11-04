@@ -1,0 +1,43 @@
+<?php
+
+return [
+    'view_cv' => 'View CV',
+    'back' => 'Back to portfolio',
+    'cv_preview' => 'CV preview',
+    'pdf_fallback' => 'If your browser cannot display the PDF, open it directly.',
+    'open_pdf' => 'Open PDF',
+
+    'download_cv' => 'Download CV (PDF)',
+    'title' => 'Siniša Glavaš — PHP & Laravel developer',
+    'description' => 'Siniša Glavaš’s portfolio. PHP and Laravel applications for optical practices and retail, practical experience and mentored development.',
+    'nav' => ['about' => 'About', 'projects' => 'Projects', 'experience' => 'Experience', 'contact' => 'Contact'],
+    'skip' => 'Skip to content', 'menu' => 'Menu', 'location' => 'Bačka Palanka, Serbia',
+    'eyebrow' => 'PHP / LARAVEL BACKEND DEVELOPER', 'hello' => 'Hello, I’m', 'name' => 'Siniša Glavaš',
+    'hero_title' => 'Real-world problems.', 'hero_accent' => 'Practical applications.',
+    'intro' => 'I build web applications that make everyday business easier. PHP and Laravel are my tools; experience in optical care and retail is my starting point.',
+    'view_projects' => 'Explore my work', 'get_in_touch' => 'Let’s talk', 'scroll' => 'Discover my work',
+    'card_caption' => 'FROM AN IDEA TO EVERYDAY USE', 'card_title' => 'Code with a practical purpose.', 'card_note' => 'Develop · use · continuously improve',
+    'years' => 'years developing my own applications', 'apps' => 'applications in real-world use', 'learning' => 'continuous learning through mentorship',
+    'about_label' => '01 / ABOUT ME', 'about_title' => 'Understanding business.\nBuilding solutions.',
+    'about_p1' => 'My background in optometry and running a business showed me how useful software can improve everyday work. That is where my Laravel applications for optical care and retail began.',
+    'about_p2' => 'I have been using and improving them for around four years — from examination records and PDF reports to stock and supplier balances. Today, I also learn through two separate mentored internships and collaborative projects.',
+    'stack' => 'TECHNOLOGIES I WORK WITH', 'stack_note' => 'Focused on backend development. HTML, CSS and JavaScript for the complete experience.',
+    'projects_label' => '02 / SELECTED PROJECTS', 'projects_title' => 'Applications I build and maintain.', 'projects_intro' => 'Independent business applications and practical examples of backend development.',
+    'repo' => 'Project overview on GitHub', 'source' => 'Explore the code', 'details' => 'More about this project',
+    'private' => 'The full source code is private. The public repository contains an overview and sample routes.', 'demo' => 'Feature illustration',
+    'projects' => [
+        ['name' => 'Optika Glavaš', 'category' => 'OPTOMETRY & BUSINESS', 'status' => 'In everyday use', 'type' => 'optics', 'url' => 'https://github.com/sinisaglavas/oko-glavas', 'tags' => ['PHP', 'Laravel', 'PDF'], 'description' => 'From an eye examination to a report in the patient’s hands. An application connecting patient care with optical retail operations.', 'features' => ['Patient records, prescriptions and examination results', 'PDF reports for delivery by email or WhatsApp', 'Eyewear and accessories inventory', 'Company invoices for patient expense reimbursement'], 'preview' => ['Examinations', 'PDF reports', 'Inventory'], 'private' => true],
+        ['name' => 'SinColor', 'category' => 'RETAIL & INVENTORY', 'status' => 'In everyday use', 'type' => 'retail', 'url' => 'https://github.com/sinisaglavas/sincolor', 'tags' => ['PHP', 'Laravel', 'Inventory'], 'description' => 'Stock and supplier balances in one place. An application supporting the day-to-day operations of a retail business.', 'features' => ['Incoming and outgoing goods records', 'Current stock overview', 'Supplier balance tracking', 'Continuous improvements based on business needs'], 'preview' => ['Incoming goods', 'Inventory', 'Suppliers'], 'private' => true],
+        ['name' => 'Shopping Cart', 'category' => 'E-COMMERCE / PRACTICAL TASK', 'status' => 'Public source code', 'type' => 'cart', 'url' => 'https://github.com/sinisaglavas/cart-task', 'tags' => ['Laravel', 'Livewire', 'MySQL'], 'description' => 'A shopping cart with ordering, stock management and automated notifications.', 'features' => ['Persistent carts for authenticated users', 'Orders and order items', 'Background jobs for low-stock notifications', 'Scheduled daily sales reports'], 'preview' => ['Cart', 'Orders', 'Reports'], 'private' => false],
+    ],
+    'experience_label' => '03 / EXPERIENCE & LEARNING', 'experience_title' => 'Growing through practice.',
+    'experience' => [
+        ['date' => '11.2025 — present', 'name' => 'ITMentorstvo', 'role' => 'Mentored backend internship · occasional', 'text' => 'Working on a prompt marketplace platform with mentor guidance. PHP, Laravel, MySQL, Redis and collaboration through Git.'],
+        ['date' => 'Current internship', 'name' => 'Integracija', 'role' => 'Independent mentored internship', 'text' => 'Contributing to a Laravel project with guidance from a senior backend developer. Collaboration through pull requests, code reviews and applying feedback.'],
+        ['date' => '05.2025 — 10.2025', 'name' => 'IspodHaube.com', 'role' => 'Backend development', 'text' => 'Contributed to backend functionality for a vehicle enthusiast platform, supporting user-generated content and community interactions.'],
+        ['date' => '04.2020 — present', 'name' => 'Optika Glavaš', 'role' => 'Optometry & business operations', 'text' => 'Managing optical retail and optometry operations. Developing and maintaining my own applications for records and inventory management.'],
+    ],
+    'education' => 'Education', 'degree' => 'Applied studies in optometry', 'faculty' => 'Faculty of Sciences, University of Novi Sad', 'course' => 'Backend development', 'school' => 'ITMentorstvo — course and mentorship',
+    'contact_label' => '04 / CONTACT', 'contact_title' => 'Good projects start\nwith a conversation.', 'contact_text' => 'For a conversation about projects, backend development or working together — get in touch.',
+    'email' => 'Send an email', 'footer' => 'Built with Laravel and JavaScript.', 'top' => 'Back to top',
+];
