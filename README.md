@@ -1,4 +1,4 @@
-# CV Portfolio — Siniša Glavaš
+# CV Portfolio
 
 ## English
 
