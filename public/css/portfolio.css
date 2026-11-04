@@ -1,10 +1,11 @@
 @import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;450;500;550;600;650;700&family=Manrope:wght@400;500;600;650;700;750;800&display=swap');
 :root {
-    --bg:#f7f8f2;
-    --ink:#202b27;
-    --muted:#66716b;
-    --green:#285642;
-    --line:#dde2d7;
+    --bg:#282828;
+    color-scheme:dark;
+    --ink:#f0f0f0;
+    --muted:#b5b5b5;
+    --green:#a9c69a;
+    --line:#3b3b3b;
     --white:#fff;
     --serif:Georgia,serif;
 }
@@ -39,6 +40,7 @@ a:focus-visible,button:focus-visible,summary:focus-visible {
 }
 ::selection {
     background:#d1e7b7;
+    color:#182018;
 }
 .container {
     width:min(1200px,calc(100% - 100px));
@@ -48,7 +50,7 @@ a:focus-visible,button:focus-visible,summary:focus-visible {
     position:sticky;
     top:0;
     z-index:20;
-    background:rgba(247,248,242,.95);
+    background:rgba(40,40,40,.95);
     backdrop-filter:blur(16px);
     border-bottom:1px solid var(--line);
 }
@@ -124,8 +126,8 @@ a:focus-visible,button:focus-visible,summary:focus-visible {
     border-radius:4px;
 }
 .languages a[aria-current] {
-    background:var(--green);
-    color:white;
+    background:#d6d6d6;
+    color:#000;
 }
 .menu-toggle {
     display:none;
@@ -210,12 +212,12 @@ h1>span {
 .button:hover {
     transform:translateY(-3px);
 }
-.button-dark {
-    background:var(--ink);
-    color:white;
+.button-dark,.button-light {
+    background:#d6d6d6;
+    color:#000;
 }
-.button-dark:hover {
-    background:var(--green);
+.button-dark:hover,.button-light:hover {
+    background:#ededed;
 }
 .button span,.text-link span {
     font-size:20px;
@@ -277,6 +279,7 @@ h1>span {
 .identity-card {
     position:relative;
     background:#e5ebdb;
+    color:#202b27;
     width:315px;
     height:375px;
     border:1px solid #ced9c1;
@@ -355,6 +358,7 @@ h1>span {
     border:1px solid #e1e6db;
     border-radius:8px;
     background:#fffffff5;
+    color:#202b27;
     padding:13px 18px;
     box-shadow:0 8px 30px #203a2610;
     font:11px monospace;
@@ -477,11 +481,11 @@ h1>span {
     border-radius:5px;
     padding:7px 13px;
     font-size:11px;
-    background:#fff8;
+    background:#333333;
 }
 .projects-section {
-    background:#eef1e9;
-    border-block:1px solid #e3e8dc;
+    background:#2e2e2e;
+    border-block:1px solid var(--line);
 }
 .section-heading {
     display:flex;
@@ -502,7 +506,7 @@ h1>span {
     gap:22px;
 }
 .project-card {
-    border:1px solid #dfe5d8;
+    border:1px solid var(--line);
     background:var(--bg);
     border-radius:11px;
     overflow:hidden;
@@ -520,6 +524,8 @@ h1>span {
     overflow:hidden;
     padding:44px 23px 35px;
     background:#dfe7d8;
+    color:#202b27;
+    --green:#285642;
 }
 .project-art.retail {
     background:#e9e2d6;
@@ -637,7 +643,7 @@ h1>span {
     gap:5px;
     align-items:center;
     letter-spacing:0;
-    color:#4c6941;
+    color:#a9c69a;
 }
 .project-status i {
     width:5px;
@@ -766,7 +772,7 @@ details ul {
 }
 .experience-item .date {
     font:10px monospace;
-    color:#6e865c;
+    color:#a9c69a;
     margin:0 0 10px;
 }
 .experience-item h3 {
@@ -787,7 +793,7 @@ details ul {
     line-height:1.9;
 }
 .contact-panel {
-    background:#243e31;
+    background:#333333;
     color:#f4f8ed;
     border-radius:12px;
     padding:58px 60px;
@@ -836,10 +842,6 @@ details ul {
     position:relative;
     z-index:1;
 }
-.button-light {
-    color:#253d29;
-    background:#e1edce;
-}
 .contact-actions>.email-address {
     font-size:14px;
     overflow-wrap:anywhere;
@@ -869,8 +871,8 @@ details ul {
     position:fixed;
     top:-100px;
     left:20px;
-    background:var(--ink);
-    color:white;
+    background:#d6d6d6;
+    color:#000;
     padding:12px;
     z-index:100;
 }
@@ -936,14 +938,14 @@ details ul {
         width:40px;
         height:40px;
         border:1px solid var(--line);
-        background:transparent;
+        background:#d6d6d6;
         border-radius:6px;
         padding:10px;
     }
     .menu-toggle span {
         height:1px;
         width:18px;
-        background:var(--ink);
+        background:#000;
     }
     .hero {
         grid-template-columns:1fr 0.8fr;
@@ -1225,7 +1227,14 @@ details ul {
         color:#333;
     }
     body {
+        --bg:#fff;
+        --ink:#202b27;
+        --muted:#555;
+        --line:#ddd;
+        --green:#285642;
+        color-scheme:light;
         background:white;
+        color:var(--ink);
     }
     .highlights {
         padding:15px 0;
