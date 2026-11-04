@@ -15,7 +15,10 @@ class PortfolioController extends Controller
         abort_unless(in_array($locale, ['sr', 'en'], true), 404);
         App::setLocale($locale);
 
-        return view('cv', ['locale' => $locale]);
+        return view('cv', [
+            'locale' => $locale,
+            'cvVersion' => hash_file('sha256', resource_path('documents/cv.pdf')),
+        ]);
     }
 
     public function previewCv(): BinaryFileResponse

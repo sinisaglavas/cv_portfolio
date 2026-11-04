@@ -86,7 +86,7 @@
             </div>
         </div>
         <div class="stack"><div><h3>{{ __('portfolio.stack') }}</h3><p>{{ __('portfolio.stack_note') }}</p></div>
-            <div class="tech-list">@foreach(['PHP', 'Laravel', 'MySQL', 'Redis', 'MongoDB', 'Git', 'Docker', 'JavaScript', 'HTML / CSS',
+            <div class="tech-list">@foreach(['PHP', 'Laravel', 'MySQL', 'Redis', 'MongoDB', 'Git', 'Docker', 'CI/CD', 'JavaScript', 'HTML / CSS',
             'Bootstrap'] as $tech)<span>{{ $tech }}</span>@endforeach
             </div>
         </div>

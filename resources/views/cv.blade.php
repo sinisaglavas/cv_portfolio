@@ -15,11 +15,11 @@
             <p class="eyebrow">SINIŠA GLAVAŠ / CV</p>
             <h1>{{ __('portfolio.cv_preview') }}</h1>
         </div>
-        <a class="button button-dark" href="{{ route('cv.download') }}">{{ __('portfolio.download_cv') }} <span aria-hidden="true">↓</span></a>
+        <a class="button button-dark" href="{{ route('cv.download', ['v' => $cvVersion]) }}">{{ __('portfolio.download_cv') }} <span aria-hidden="true">↓</span></a>
     </div>
-    <p class="cv-fallback">{{ __('portfolio.pdf_fallback') }} <a href="{{ route('cv.preview') }}">{{ __('portfolio.open_pdf') }} ↗</a></p>
-    <object class="cv-document" data="{{ route('cv.preview') }}" type="application/pdf" aria-label="{{ __('portfolio.cv_preview') }}">
-        <p>{{ __('portfolio.pdf_fallback') }} <a href="{{ route('cv.preview') }}">{{ __('portfolio.open_pdf') }}</a></p>
+    <p class="cv-fallback">{{ __('portfolio.pdf_fallback') }} <a href="{{ route('cv.preview', ['v' => $cvVersion]) }}">{{ __('portfolio.open_pdf') }} ↗</a></p>
+    <object class="cv-document" data="{{ route('cv.preview', ['v' => $cvVersion]) }}" type="application/pdf" aria-label="{{ __('portfolio.cv_preview') }}">
+        <p>{{ __('portfolio.pdf_fallback') }} <a href="{{ route('cv.preview', ['v' => $cvVersion]) }}">{{ __('portfolio.open_pdf') }}</a></p>
     </object>
 </main>
 </body>
