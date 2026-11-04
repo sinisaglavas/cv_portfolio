@@ -507,9 +507,11 @@ h1>span {
 .project-grid {
     display:grid;
     grid-template-columns:repeat(4,minmax(0,1fr));
+    align-items:start;
     gap:22px;
 }
 .project-card {
+    min-height:var(--project-card-height,0px);
     border:1px solid var(--line);
     background:var(--bg);
     border-radius:11px;

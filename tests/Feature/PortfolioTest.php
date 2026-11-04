@@ -14,7 +14,7 @@ class PortfolioTest extends TestCase
             ->assertSee('Od stvarnog problema')
             ->assertSee('Pogledaj CV')
             ->assertSee('Optika Glavaš')
-            ->assertSee('SinColor')
+            ->assertSee('Sin Kolor')
             ->assertSee('Shopping Cart')
             ->assertSee('/en" lang="en"', false)
             ->assertDontSee('portfolio.hero_title');
