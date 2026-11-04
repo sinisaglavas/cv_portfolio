@@ -518,10 +518,9 @@ h1>span {
     overflow:hidden;
     display:flex;
     flex-direction:column;
-    transition:box-shadow .25s,transform .25s;
+    transition:box-shadow .25s;
 }
 .project-card:hover {
-    transform:translateY(-4px);
     box-shadow:0 15px 40px #203a2609;
 }
 .project-art {
@@ -676,7 +675,7 @@ h1>span {
     display:flex;
     gap:6px;
     flex-wrap:wrap;
-    margin-top:auto;
+    margin-top:0;
     margin-bottom:20px;
 }
 .tags span {
@@ -719,6 +718,7 @@ details ul {
     color:var(--muted);
 }
 .project-link {
+    margin-top:auto;
     border-top:1px solid var(--line);
     padding-top:16px;
     display:flex;
