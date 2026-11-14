@@ -8,5 +8,5 @@ Route::get('/cv/pdf', [PortfolioController::class, 'previewCv'])->name('cv.previ
 Route::get('/cv/download', [PortfolioController::class, 'downloadCv'])->name('cv.download');
 
 Route::get('/{locale?}', PortfolioController::class)
-    ->whereIn('locale', ['sr', 'en'])
+    ->whereIn('locale', ['en'])
     ->name('portfolio');

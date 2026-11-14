@@ -9,7 +9,7 @@
 </head>
 <body>
 <main class="container cv-page">
-    <a class="text-link" href="{{ route('portfolio', ['locale' => $locale]) }}#about">← {{ __('portfolio.back') }}</a>
+    <a class="text-link" href="{{ route('portfolio', ['locale' => $locale]) }}#projects">← {{ __('portfolio.back') }}</a>
     <div class="cv-toolbar">
         <div>
             <p class="eyebrow">SINIŠA GLAVAŠ / CV</p>

@@ -10,7 +10,7 @@ return [
     'download_cv' => 'Preuzmi CV (PDF)',
     'title' => 'Siniša Glavaš — PHP & Laravel developer',
     'description' => 'Portfolio Siniše Glavaša. PHP i Laravel aplikacije za optiku i trgovinu, praktično iskustvo i mentorski vođen razvoj.',
-    'nav' => ['about' => 'O meni', 'projects' => 'Projekti', 'experience' => 'Iskustvo', 'contact' => 'Kontakt'],
+    'nav' => ['projects' => 'Projekti'],
     'skip' => 'Pređi na sadržaj', 'menu' => 'Meni', 'location' => 'Bačka Palanka, Srbija',
     'eyebrow' => 'PHP / LARAVEL BACKEND DEVELOPER',
     'hello' => 'Zdravo, ja sam', 'name' => 'Siniša Glavaš',
@@ -31,9 +31,6 @@ return [
     'private' => 'Kompletan kod je privatan. Javni repozitorijum sadrži opis i primer ruta.',
     'demo' => 'Ilustracija funkcionalnosti',
     'projects' => [
-        ['name' => 'Optika Glavaš', 'category' => 'OPTOMETRIJA & POSLOVANJE', 'status' => 'U svakodnevnoj upotrebi', 'type' => 'optics', 'url' => 'https://github.com/sinisaglavas/oko-glavas', 'tags' => ['PHP', 'Laravel', 'JavaScript', 'PDF'], 'description' => 'Od optometrijskog pregleda do nalaza u rukama pacijenta. Aplikacija koja povezuje rad sa pacijentima i poslovanje optike.', 'features' => ['Evidencija pacijenata, dioptrije i rezultata pregleda', 'PDF nalazi za slanje emailom ili putem WhatsApp-a', 'Lager naočara i dodatne opreme', 'Fakture firmama za refundaciju troškova', 'Vođenje evidencije plaćanja na rate'], 'preview' => ['Pregledi', 'PDF nalazi', 'Lager'], 'private' => true],
-        ['name' => 'Sin Kolor', 'category' => 'TRGOVINA & ROBNO POSLOVANJE', 'status' => 'U svakodnevnoj upotrebi', 'type' => 'retail', 'url' => 'https://github.com/sinisaglavas/sincolor', 'tags' => ['PHP', 'Laravel', 'JavaScript', 'Inventory'], 'description' => 'Jasan pregled robe i obaveza na jednom mestu. Aplikacija za svakodnevno praćenje poslovanja prodavnice.', 'features' => ['Evidencija ulaza i izlaza robe', 'Pregled trenutnog stanja lagera', 'Praćenje dugovanja prema dobavljačima', 'Kontinuirane dorade prema potrebama poslovanja'], 'preview' => ['Ulaz robe', 'Lager', 'Dobavljači'], 'private' => true],
-        ['name' => 'Shopping Cart', 'category' => 'E-COMMERCE / PRAKTIČNI ZADATAK', 'status' => 'Javni kod', 'type' => 'cart', 'url' => 'https://github.com/sinisaglavas/cart-task', 'tags' => ['Laravel', 'Livewire', 'MySQL'], 'description' => 'Korpa za kupovinu sa naručivanjem, upravljanjem zalihama i automatizovanim obaveštenjima.', 'features' => ['Trajna korpa za prijavljene korisnike', 'Porudžbine i stavke porudžbine', 'Pozadinski poslovi za obaveštenja o zalihama', 'Zakazani dnevni izveštaji o prodaji'], 'preview' => ['Korpa', 'Porudžbine', 'Izveštaji'], 'private' => false],
         ['name' => 'Voltio', 'category' => 'E-COMMERCE / WEB PRODAVNICA', 'status' => 'U razvoju', 'type' => 'commerce', 'url' => 'https://github.com/sinisaglavas/eCommerce', 'tags' => ['Laravel', 'Docker', 'CI/CD', 'MySQL', 'Redis'], 'description' => 'Web prodavnica u razvoju za rezervisanje i kupovinu proizvoda, uz praćenje porudžbina i Docker razvojno okruženje.', 'features' => ['Automatizovano testiranje kroz CI/CD pipeline', 'Katalog proizvoda po kategorijama, korpa i rezervacije', 'Kupovina i istorija porudžbina', 'Admin panel i praćenje plaćanja i dostave', 'Zakazana obrada neplaćenih porudžbina starijih od 48 sati', 'Docker Compose okruženje sa Nginx, PHP-FPM, MySQL i Redis servisima'], 'preview' => ['Proizvodi', 'Rezervacije', 'Porudžbine'], 'private' => false],
     ],
     'experience_label' => '03 / ISKUSTVO & UČENJE', 'experience_title' => 'Praksa koja gradi znanje.',

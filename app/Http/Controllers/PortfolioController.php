@@ -11,8 +11,8 @@ class PortfolioController extends Controller
 {
     public function showCv(Request $request): View
     {
-        $locale = $request->query('lang', 'sr');
-        abort_unless(in_array($locale, ['sr', 'en'], true), 404);
+        $locale = $request->query('lang', 'en');
+        abort_unless($locale === 'en', 404);
         App::setLocale($locale);
 
         return view('cv', [
@@ -34,7 +34,7 @@ class PortfolioController extends Controller
         return response()->download(resource_path('documents/cv.pdf'), 'Sinisa-Glavas-CV.pdf');
     }
 
-    public function __invoke(string $locale = 'sr'): View
+    public function __invoke(string $locale = 'en'): View
     {
         App::setLocale($locale);
 
