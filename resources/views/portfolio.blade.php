@@ -79,15 +79,23 @@
                             <div class="project-content"><div class="project-meta"><span>{{ $project['category'] }}</span><span
                                         class="project-status"><i></i>{{ $project['status'] }}</span></div><h3>{{ $project['name'] }}</h3>
                                 <p>{{ $project['description'] }}</p>
-                                <div class="project-video" role="img" aria-label="Project walkthrough video coming soon">
-                                    <div class="video-preview-top"><span>Voltio — Project Walkthrough</span><span class="video-soon">Coming soon</span></div>
-                                    <div class="video-preview-center">
-                                        <span class="video-play" aria-hidden="true">▶</span>
-                                        <strong>Behind the application</strong>
-                                        <span>A closer look at Voltio, its features and how it works.</span>
-                                    </div>
-                                    <div class="video-preview-bottom"><span>▶ &nbsp; 0:00 / --:--</span><span aria-hidden="true">▣</span></div>
-                                    <span class="video-progress" aria-hidden="true"></span>
+                                <div class="project-videos">
+                                <div class="project-video project-video-embedded">
+                                    <iframe src="https://www.youtube-nocookie.com/embed/cPpthwlqtc4"
+                                            title="Voltio — Project Walkthrough"
+                                            loading="lazy"
+                                            allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                                            referrerpolicy="strict-origin-when-cross-origin"
+                                            allowfullscreen></iframe>
+                                </div>
+                                <div class="project-video project-video-embedded">
+                                    <iframe src="https://www.youtube-nocookie.com/embed/Tex_G0Sa4_g"
+                                            title="Voltio — CI/CD Pipeline"
+                                            loading="lazy"
+                                            allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                                            referrerpolicy="strict-origin-when-cross-origin"
+                                            allowfullscreen></iframe>
+                                </div>
                                 </div>
                                 <div class="tags">@foreach($project['tags'] as $tag)<span>{{ $tag }}</span>
                                     @endforeach
