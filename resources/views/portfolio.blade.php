@@ -89,7 +89,7 @@
                                             allowfullscreen></iframe>
                                 </div>
                                 <div class="project-video project-video-embedded">
-                                    <iframe src="https://www.youtube-nocookie.com/embed/Tex_G0Sa4_g"
+                                    <iframe src="https://www.youtube-nocookie.com/embed/BNDkT6ah3_w"
                                             title="Voltio — CI/CD Pipeline"
                                             loading="lazy"
                                             allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
