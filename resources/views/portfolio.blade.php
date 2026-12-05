@@ -4,122 +4,27 @@
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
     <meta name="description" content="{{ __('portfolio.description') }}">
-    <meta name="theme-color" content="#f7f8f2">
+    <meta name="theme-color" content="#10101C">
     <title>{{ __('portfolio.title') }}</title>
     <link rel="icon" href="{{ asset('favicon.svg') }}" type="image/svg+xml">
-    <link rel="stylesheet" href="{{ asset('css/portfolio.css') }}?v=3">
-    <script src="{{ asset('js/portfolio.js') }}?v=1" defer></script>
+    <link rel="stylesheet" href="{{ asset('css/portfolio.css') }}?v=4">
+    <script src="{{ asset('js/portfolio.js') }}?v=2" defer></script>
 </head>
 <body id="home" class="portfolio-page">
-<div class="code-river" aria-hidden="true">
-    @foreach([
-        'const build = (idea) => create(idea);   git commit -m "keep learning"   ∑ ideas → solutions   docker compose up -d',
-        'interface Solution { build(): Application; }   x² + y² = r²   composer install   cache.remember(key, resolve)',
-        'SELECT ideas FROM possibilities;   function solve(problem) { return solution; }   O(n log n)   tests → build → deploy',
-        'const ready = await Promise.all(tasks);   ∇ f(x)   git checkout -b feature   assertEquals(expected, actual)',
-        'Route::get("/", PortfolioController::class);   ∫ creativity dt   npm run build   if (curious) { keepLearning(); }',
-        'HTTP 200 OK   export default application;   lim n → ∞   redis.get("next-idea")   pipeline: test → build',
-        'class Developer { learn(); build(); improve(); }   ∀ problem ∃ solution   php artisan test   while (true) { create(); }',
-        'const stack = ["PHP", "Laravel", "Docker"];   a² + b² = c²   DB::transaction($callback)   review → refine',
-        'services: app, mysql, redis   f(x) = idea + effort   await nextChallenge();   git push origin main',
-        'Collection::make($ideas)->map($build);   log₂(n)   npm run dev   describe("application", testSuite)',
-        'return response()->json($result);   01001000 01101001   clean code • practical solutions   λ x → build(x)',
-    ] as $codeLine)
-        <div class="code-river-row">
-            <div class="code-river-track"><span>{{ $codeLine }} &nbsp; // &nbsp; </span><span>{{ $codeLine }} &nbsp; // &nbsp; </span></div>
-        </div>
-    @endforeach
-</div>
-<a class="skip-link" href="#main">{{ __('portfolio.skip') }}</a>
+<svg class="icon-sprite" aria-hidden="true"><symbol id="icon-code" viewBox="0 0 24 24"><path d="m8 8-4 4 4 4m8-8 4 4-4 4m-3-11-2 14"/></symbol><symbol id="icon-layers" viewBox="0 0 24 24"><path d="m12 3 8 4-8 4-8-4 8-4Zm-8 9 8 4 8-4m-16 5 8 4 8-4"/></symbol><symbol id="icon-git" viewBox="0 0 24 24"><path d="M6 3v5h5M18 21v-5h-5M18 8a7 7 0 0 0-12-3L6 8m0 8a7 7 0 0 0 12 3v-3"/></symbol><symbol id="icon-monitor" viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="13" rx="2"/><path d="M8 21h8m-4-4v4"/></symbol><symbol id="icon-file" viewBox="0 0 24 24"><path d="M6 3h8l4 4v14H6a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2Zm8 0v5h5M8 13h8m-4-4v4"/></symbol><symbol id="icon-github" viewBox="0 0 24 24"><path d="M12 2.7a9.3 9.3 0 0 0-2.9 18c.5.1.6-.2.6-.4v-1.8c-2.6.5-3.1-1.1-3.1-1.1-.4-1.1-1-1.4-1-1.4-.8-.5.1-.5.1-.5.9.1 1.4.9 1.4.9.8 1.4 2.2 1 2.7.8.1-.6.3-1 .6-1.3-2-.2-4.2-1-4.2-4.5 0-1 .4-1.8 1-2.5-.1-.2-.4-1.2.1-2.4 0 0 .8-.3 2.5.9a8 8 0 0 1 4.5 0c1.8-1.2 2.6-.9 2.6-.9.5 1.2.2 2.2.1 2.4.6.7.9 1.5.9 2.5 0 3.5-2.1 4.3-4.2 4.5.3.3.6.8.6 1.7v2.5c0 .2.2.5.6.4A9.3 9.3 0 0 0 12 2.7Z"/></symbol><symbol id="icon-mail" viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m4 7 8 6 8-6"/></symbol><symbol id="icon-play" viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="16" rx="3"/><path d="m10 8 5 4-5 4V8Z"/></symbol><symbol id="icon-info" viewBox="0 0 24 24"><circle cx="12" cy="12" r="8.5"/><path d="M12 11v5m0-8h.01"/></symbol><symbol id="icon-chevron" viewBox="0 0 24 24"><path d="m7 10 5 5 5-5"/></symbol><symbol id="icon-arrow-down" viewBox="0 0 24 24"><path d="M12 4v15m-6-6 6 6 6-6"/></symbol></svg>
+<a class="skip-link" href="#main">Skip to content</a>
+<header class="site-header"><div class="container header-inner"><a class="brand" href="#home">Sinisa Glavas</a><nav class="navigation" aria-label="Primary navigation"><a href="#home">Home</a><a href="#projects">Projects</a><a href="{{ route('cv') }}" target="_blank" rel="noopener noreferrer">CV</a><a class="contact-button" href="#contact"><svg><use href="#icon-mail"/></svg>Contact</a></nav></div></header>
 <main id="main">
-    <div class="portfolio-intro container">
-        <div class="intro-name">
-            <p class="intro-label">My name is</p>
-            <h1>Sinisa Glavas</h1>
-        </div>
-        <p class="intro-role">Software and Web Developer</p>
-        <p class="intro-description">Building web applications with clean architecture and practical solutions</p>
-    </div>
-    <section class="cv-summary container" aria-labelledby="cv-summary-title">
-        <div class="cv-summary-card">
-            <p class="eyebrow">BACKGROUND & SKILLS</p>
-            <h2 id="cv-summary-title">A quick look at my CV</h2>
-            <ul>
-                <li><strong>Backend development</strong> — PHP and Laravel, with MySQL, Redis and MongoDB.</li>
-                <li><strong>Practical experience</strong> — around four years developing and maintaining applications for optical care and retail.</li>
-                <li><strong>Development workflow</strong> — Git, Docker and automated testing through CI/CD pipelines.</li>
-                <li><strong>Frontend</strong> — HTML, CSS and JavaScript for complete web applications.</li>
-            </ul>
-            <a class="button button-dark" href="{{ route('cv') }}" target="_blank" rel="noopener noreferrer">View CV <span aria-hidden="true">↗</span></a>
-        </div>
+    <section class="hero container" aria-labelledby="hero-title">
+        <div class="hero-copy"><p class="eyebrow">HELLO, I'M</p><h1 id="hero-title">Sinisa Glavas</h1><p class="hero-title">Full Stack Developer</p><p class="hero-description">Full Stack developer focused on building practical web applications with attention to clean structure, maintainable code, and reliable development workflows. Beyond programming itself, I’m interested in understanding how applications are organized, improved, and supported through automation and efficient processes.</p><div class="hero-actions"><a class="button button-secondary" href="#projects">View Projects<svg><use href="#icon-arrow-down"/></svg></a><a class="button button-primary" href="{{ route('cv') }}" target="_blank" rel="noopener noreferrer"><svg><use href="#icon-file"/></svg>View CV</a></div></div>
     </section>
-    <section id="projects" class="projects-section section" aria-labelledby="portfolio-title">
-        <div class="container">
-            <div class="portfolio-panel">
-                <h2 id="portfolio-title">Portfolio</h2>
-                <div class="project-grid">
-                    @foreach(__('portfolio.projects') as $project)
-                        <article class="project-card">
-                            <div class="project-art {{ $project['type'] }}" aria-hidden="true">
-                                <span class="project-number">0{{ $loop->iteration }}</span>
-                                <div class="mini-app"><div class="mini-header">
-                                        <span class="mini-logo">{{ $project['type'] === 'optics' ? '◎' : ($project['type'] === 'retail' ? '▥' : '▢') }}
-                                        </span><strong>{{ $project['name'] }}</strong>
-                                        <span class="mini-dots">•••</span></div><div class="mini-body">
-                                        <div class="mini-side"><i></i><i></i><i></i><i></i></div>
-                                        <div class="mini-content">@foreach($project['preview'] as $item)
-                                                <div class="mini-row"><span class="mini-check">✓</span>
-                                                    <span>{{ $item }}</span>
-                                                    <span class="mini-arrow">↗</span>
-                                                </div>@endforeach</div>
-                                    </div>
-                                </div>
-                                <span class="preview-caption">{{ __('portfolio.demo') }}</span>
-                            </div>
-                            <div class="project-content"><div class="project-meta"><span>{{ $project['category'] }}</span><span
-                                        class="project-status"><i></i>{{ $project['status'] }}</span></div><h3>{{ $project['name'] }}</h3>
-                                <p>{{ $project['description'] }}</p>
-                                <div class="project-videos">
-                                <div class="project-video project-video-embedded">
-                                    <iframe src="https://www.youtube-nocookie.com/embed/cPpthwlqtc4"
-                                            title="Voltio — Project Walkthrough"
-                                            loading="lazy"
-                                            allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
-                                            referrerpolicy="strict-origin-when-cross-origin"
-                                            allowfullscreen></iframe>
-                                </div>
-                                <div class="project-video project-video-embedded">
-                                    <iframe src="https://www.youtube-nocookie.com/embed/BNDkT6ah3_w"
-                                            title="Voltio — CI/CD Pipeline"
-                                            loading="lazy"
-                                            allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
-                                            referrerpolicy="strict-origin-when-cross-origin"
-                                            allowfullscreen></iframe>
-                                </div>
-                                </div>
-                                <div class="tags">@foreach($project['tags'] as $tag)<span>{{ $tag }}</span>
-                                    @endforeach
-                                </div>
-                                <details><summary>{{ __('portfolio.details') }} <span class="details-arrow" aria-hidden="true"></span></summary>
-                                    <ul>@foreach($project['features'] as $feature)<li>{{ $feature }}</li>@endforeach</ul>
-                                    @if($project['private'])<p class="private-note">{{ __('portfolio.private') }}</p>@endif
-                                </details>
-                                <a class="project-link" href="{{ $project['url'] }}" target="_blank" rel="noopener noreferrer">{{ __($project['private'] ? 'portfolio.repo' : 'portfolio.source') }}
-                                    <span aria-hidden="true">↗</span>
-                                </a>
-                            </div>
-                        </article>
-                    @endforeach
-                </div>
-            </div>
-        </div>
-    </section>
+    <section id="skills" class="skills-section container" aria-labelledby="skills-title"><div class="skills-inner"><div class="skills-card"><div class="skills-copy"><h2 id="skills-title">Technical Skills</h2><p>Technologies and tools I use to build structured, reliable, and maintainable web applications.</p></div><div class="technology-badges" aria-label="Technical skills"><div class="technology-row">@foreach(['HTML' => 'html', 'CSS' => 'css', 'Bootstrap' => 'bootstrap', 'JavaScript' => 'javascript'] as $technology => $icon)<span><img src="{{ asset("images/tech/{$icon}.svg") }}" alt="" width="24" height="24">{{ $technology }}</span>@endforeach</div><div class="technology-row">@foreach(['PHP' => 'php', 'Laravel' => 'laravel', 'MySQL' => 'mysql', 'Redis' => 'redis'] as $technology => $icon)<span><img src="{{ asset("images/tech/{$icon}.svg") }}" alt="" width="24" height="24">{{ $technology }}</span>@endforeach</div><div class="technology-row">@foreach(['Docker' => 'docker', 'Git' => 'git', 'GitHub Actions' => 'github-actions'] as $technology => $icon)<span><img src="{{ asset("images/tech/{$icon}.svg") }}" alt="" width="24" height="24">{{ $technology }}</span>@endforeach</div></div></div><aside class="expertise-card" aria-label="Expertise"><div class="expertise-row"><svg><use href="#icon-code"/></svg><div><h2>Full Stack Development</h2><p>Building web applications with PHP, Laravel, MySQL, Redis, HTML, CSS and JavaScript.</p></div></div><div class="expertise-row"><svg><use href="#icon-layers"/></svg><div><h2>Application Structure</h2><p>Focused on understanding how features, data flow and interfaces work together inside a complete application.</p></div></div><div class="expertise-row"><svg><use href="#icon-git"/></svg><div><h2>Development Workflow</h2><p>Interested in Git, Docker, testing and CI/CD as part of a structured and reliable development process.</p></div></div><div class="expertise-row"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5.5A2.5 2.5 0 0 1 6.5 3H12v17H6.5A2.5 2.5 0 0 0 4 22V5.5ZM20 5.5A2.5 2.5 0 0 0 17.5 3H12v17h5.5A2.5 2.5 0 0 1 20 22V5.5Z"/></svg><div><h2>Continuous Learning</h2><p>Motivated to improve through hands-on projects, technical exploration and practical problem solving.</p></div></div></aside></div></section>
+    <section id="projects" class="projects-section container" aria-labelledby="projects-title"><div class="section-heading"><p class="eyebrow">PROJECTS</p><h2 id="projects-title">Projects</h2></div><article class="project-card"><div class="project-layout">
+        <div class="project-info"><div class="project-meta"><span>E-COMMERCE / DEPLOYMENT</span></div><h3>Voltio</h3><p>An e-commerce web application designed for product reservations, purchasing and order tracking.</p><p>Built with Laravel, MySQL and Redis, using a Docker-based development environment and a CI/CD pipeline for automated testing, application builds and deployment.</p><div class="project-tags"><span>Laravel</span><span>Docker</span><span>CI/CD</span><span>MySQL</span><span>Redis</span></div><a class="button button-secondary project-link" href="https://github.com/sinisaglavas/eCommerce" target="_blank" rel="noopener noreferrer"><svg><use href="#icon-github"/></svg>View on GitHub <b aria-hidden="true">↗</b></a></div>
+        <section class="video-card" aria-labelledby="demo-title"><div class="video-card-heading"><svg><use href="#icon-play"/></svg><div><h4 id="demo-title">Application Demo</h4><p>Overview of the Voltio e-commerce platform.</p></div></div><div class="video-embed"><iframe src="https://www.youtube-nocookie.com/embed/cPpthwlqtc4" title="Voltio application demo" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe><a class="video-external-link" href="https://www.youtube.com/watch?v=cPpthwlqtc4" target="_blank" rel="noopener noreferrer" aria-label="Open the Voltio application demo on YouTube"></a></div></section>
+        <section class="video-card" aria-labelledby="pipeline-title"><div class="video-card-heading"><svg><use href="#icon-play"/></svg><div><h4 id="pipeline-title">CI/CD Pipeline – Deployment Process</h4><p>End-to-end CI/CD workflow: from Git to deployment.</p></div></div><div class="video-embed"><iframe src="https://www.youtube-nocookie.com/embed/BNDkT6ah3_w" title="Voltio CI/CD pipeline deployment process" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe><a class="video-external-link" href="https://www.youtube.com/watch?v=BNDkT6ah3_w" target="_blank" rel="noopener noreferrer" aria-label="Open the Voltio CI/CD pipeline video on YouTube"></a></div></section>
+    </div><details class="project-details"><summary><svg><use href="#icon-info"/></svg><span>More about this project</span><svg class="chevron"><use href="#icon-chevron"/></svg></summary><div class="project-details-content"><section><h4>Application Features</h4><dl><div><dt>Shopping experience</dt><dd>The project covers browsing product categories, reviewing item details and managing a cart before making a reservation or purchase.</dd></div><div><dt>Customer accounts</dt><dd>Registration, sign-in and purchase history bring the shopping journey together around an individual account.</dd></div><div><dt>Order visibility</dt><dd>Tracking covers status changes, payment progress, shipping information and delivery dates, giving customers a clearer picture of each purchase.</dd></div><div><dt>Administration</dt><dd>A dedicated admin panel provides a separate interface for managing the store.</dd></div></dl></section><section><h4>Technical Implementation</h4><dl><div><dt>Scheduled order handling (v1.0)</dt><dd>This version includes an hourly task that marks orders left unpaid for more than 48 hours as payment failed, reducing the need for manual follow-up.</dd></div><div><dt>Reproducible development</dt><dd>Docker Compose brings together Nginx, PHP-FPM, MySQL and Redis, with separate workspace and migration services. Demo seeders provide a catalog of 84 products across six categories.</dd></div><div><dt>Automated quality checks</dt><dd>Application tests run through a CI/CD pipeline as part of the development workflow.</dd></div></dl></section><button class="show-less" type="button">Show less <span aria-hidden="true">↑</span></button></div></details></article></section>
 </main>
-<footer class="footer">
-    <div class="container footer-inner">
-        <p>© {{ date('Y') }} Siniša Glavaš. <span>{{ __('portfolio.footer') }}</span></p>
-        <a href="#home">{{ __('portfolio.top') }} ↑</a>
-    </div>
-</footer>
-</body>
-</html>
+<section id="contact" class="contact-section container" aria-labelledby="contact-title"><div class="section-heading"><h2 id="contact-title">Contact</h2></div><div class="contact-card"><h3>Contact Me</h3><p>Interested in discussing Full Stack Developer opportunities and project collaborations.</p><a class="contact-email" href="mailto:sinisa.glavas.dev@gmail.com"><svg aria-hidden="true"><use href="#icon-mail"/></svg>sinisa.glavas.dev@gmail.com</a></div></section>
+<footer class="footer"><div class="container footer-inner"><p>© {{ date('Y') }} Sinisa Glavas. All rights reserved.</p><a class="social-link" href="https://github.com/sinisaglavas" target="_blank" rel="noopener noreferrer" aria-label="GitHub"><svg><use href="#icon-github"/></svg></a></div></footer>
+</body></html>
