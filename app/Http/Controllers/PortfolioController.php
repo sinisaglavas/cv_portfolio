@@ -17,7 +17,6 @@ class PortfolioController extends Controller
 
         return view('cv', [
             'locale' => $locale,
-            'cvVersion' => hash_file('sha256', resource_path('documents/cv.pdf')),
         ]);
     }
 

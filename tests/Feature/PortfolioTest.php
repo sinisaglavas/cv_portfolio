@@ -50,9 +50,21 @@ class PortfolioTest extends TestCase
             ->assertDontSee('href="#skills"', false);
     }
 
-    public function test_cv_page_shows_embedded_document_and_download_link(): void
+    public function test_cv_page_renders_a_printable_html_cv(): void
     {
-        $this->get('/cv')->assertSee('CV preview')->assertSee('Download CV (PDF)');
+        $this->get('/cv')
+            ->assertSee('Siniša Glavaš')
+            ->assertSee('Backend Developer')
+            ->assertSee('Contact')
+            ->assertSee('Technologies')
+            ->assertSee('Work Experience')
+            ->assertSee('cv-sheet--a4', false)
+            ->assertSee('cv-timeline', false)
+            ->assertSee('Print / Save as PDF')
+            ->assertSee('data-print-cv', false)
+            ->assertDontSee('Core Strengths')
+            ->assertDontSee('Tomislav Nikolić')
+            ->assertDontSee('<object', false);
     }
 
     public function test_cv_preview_is_displayed_inline(): void
