@@ -3,10 +3,10 @@
 <head>
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
-    <meta name="description" content="CV of Siniša Glavaš, Backend Developer.">
-    <title>Siniša Glavaš — Backend Developer</title>
+    <meta name="description" content="CV of Siniša Glavaš, Full Stack Developer.">
+    <title>Siniša Glavaš — Full Stack Developer</title>
     <link rel="icon" href="{{ asset('favicon.svg') }}" type="image/svg+xml">
-    <link rel="stylesheet" href="{{ asset('css/portfolio.css') }}?v=7">
+    <link rel="stylesheet" href="{{ asset('css/portfolio.css') }}?v=11">
     <script src="{{ asset('js/cv.js') }}?v=1" defer></script>
 </head>
 <body class="cv-body">
@@ -15,7 +15,10 @@
     <symbol id="cv-icon-phone" viewBox="0 0 24 24"><path d="M7 3h3l1.5 4-2 1.5c1.1 2.2 2.8 3.9 5 5l1.5-2 4 1.5v3c0 1.1-.9 2-2 2C10.8 18 5 12.2 5 5c0-1.1.9-2 2-2Z"/></symbol>
     <symbol id="cv-icon-pin" viewBox="0 0 24 24"><path d="M20 10c0 5-8 11-8 11S4 15 4 10a8 8 0 1 1 16 0Z"/><circle cx="12" cy="10" r="2.5"/></symbol>
     <symbol id="cv-icon-github" viewBox="0 0 24 24"><path d="M12 2.7a9.3 9.3 0 0 0-2.9 18c.5.1.6-.2.6-.4v-1.8c-2.6.5-3.1-1.1-3.1-1.1-.4-1.1-1-1.4-1-1.4-.8-.5.1-.5.1-.5.9.1 1.4.9 1.4.9.8 1.4 2.2 1 2.7.8.1-.6.3-1 .6-1.3-2-.2-4.2-1-4.2-4.5 0-1 .4-1.8 1-2.5-.1-.2-.4-1.2.1-2.4 0 0 .8-.3 2.5.9a8 8 0 0 1 4.5 0c1.8-1.2 2.6-.9 2.6-.9.5 1.2.2 2.2.1 2.4.6.7.9 1.5.9 2.5 0 3.5-2.1 4.3-4.2 4.5.3.3.6.8.6 1.7v2.5c0 .2.2.5.6.4A9.3 9.3 0 0 0 12 2.7Z"/></symbol>
+    <symbol id="cv-icon-youtube" viewBox="0 0 24 24"><path d="M21 12c0 3.1-.4 5-1 6-.6.6-1.5 1-3 1.1-1.5.1-3.2.2-5 .2s-3.5-.1-5-.2c-1.5-.1-2.4-.5-3-1.1-.6-1-1-2.9-1-6s.4-5 1-6c.6-.6 1.5-1 3-1.1 1.5-.1 3.2-.2 5-.2s3.5.1 5 .2c1.5.1 2.4.5 3 1.1.6 1 1 2.9 1 6Z"/><path d="m10 9 5 3-5 3V9Z"/></symbol>
     <symbol id="cv-icon-globe" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.4 2.5 3.6 5.5 3.6 9S14.4 18.5 12 21c-2.4-2.5-3.6-5.5-3.6-9S9.6 5.5 12 3Z"/></symbol>
+    <symbol id="cv-icon-layers" viewBox="0 0 24 24"><path d="m12 3 8 4-8 4-8-4 8-4Zm-8 9 8 4 8-4m-16 5 8 4 8-4"/></symbol>
+    <symbol id="cv-icon-git" viewBox="0 0 24 24"><path d="M6 3v5h5M18 21v-5h-5M18 8a7 7 0 0 0-12-3L6 8m0 8a7 7 0 0 0 12 3v-3"/></symbol>
     <symbol id="cv-icon-user" viewBox="0 0 24 24"><circle cx="12" cy="8" r="3.5"/><path d="M5 21c.7-4.1 3-6.2 7-6.2s6.3 2.1 7 6.2"/></symbol>
     <symbol id="cv-icon-briefcase" viewBox="0 0 24 24"><rect x="3" y="7" width="18" height="12" rx="2"/><path d="M8 7V5a2 2 0 0 1 2-2h4a2 2 0 0 1 2 2v2m-13 5h18M10 12v2h4v-2"/></symbol>
     <symbol id="cv-icon-graduation" viewBox="0 0 24 24"><path d="m3 9 9-5 9 5-9 5-9-5Zm4 3v5l5 3 5-3v-5"/></symbol>
@@ -23,7 +26,7 @@
 
 <main class="cv-page">
     <div class="cv-actions container">
-        <a class="text-link" href="{{ route('portfolio', ['locale' => $locale]) }}#projects">← {{ __('portfolio.back') }}</a>
+        <a class="text-link" href="{{ route('portfolio', ['locale' => 'en']) }}#home">← Back</a>
         <button class="button button-primary" type="button" data-print-cv>Print / Save as PDF <span aria-hidden="true">↓</span></button>
     </div>
 
@@ -32,7 +35,7 @@
             <div class="cv-header-copy">
                 <p class="cv-kicker">CURRICULUM VITAE</p>
                 <h1 id="cv-name">Siniša Glavaš</h1>
-                <p class="cv-role">Backend Developer</p>
+                <p class="cv-role">Full Stack Developer</p>
             </div>
             <div class="cv-header-art" aria-hidden="true"><i></i><i></i><i></i></div>
         </header>
@@ -46,6 +49,7 @@
                         <a href="tel:+381605590990"><svg><use href="#cv-icon-phone"/></svg><span>+381 60 55 90 990</span></a>
                         <span><svg><use href="#cv-icon-pin"/></svg><span>Bačka Palanka, Serbia</span></span>
                         <a href="https://github.com/sinisaglavas" target="_blank" rel="noopener noreferrer"><svg><use href="#cv-icon-github"/></svg><span>github.com/sinisaglavas</span></a>
+                        <a href="https://www.youtube.com/@sinisha_g" target="_blank" rel="noopener noreferrer"><svg><use href="#cv-icon-youtube"/></svg><span>youtube.com/@sinisha_g</span></a>
                         <a href="{{ route('portfolio', ['locale' => $locale]) }}"><svg><use href="#cv-icon-globe"/></svg><span>Portfolio website</span></a>
                     </address>
                 </section>
@@ -69,7 +73,7 @@
             <div class="cv-main-content">
                 <section class="cv-main-section" aria-labelledby="about-heading">
                     <div class="cv-section-title"><span><svg><use href="#cv-icon-user"/></svg></span><h2 id="about-heading">About</h2></div>
-                    <p class="cv-profile-text">Laravel Backend Developer focused on reliable, scalable backend systems. I work with API integrations, database optimization and efficient server-side solutions using SQL and MongoDB, with attention to clean architecture, performance and maintainable code.</p>
+                    <p class="cv-profile-text">Full Stack developer focused on building practical web applications with attention to clean structure, maintainable code, and reliable development workflows. Beyond programming itself, I’m interested in understanding how applications are organized, improved, and supported through automation and efficient processes.</p>
                 </section>
 
                 <section class="cv-main-section" aria-labelledby="experience-heading">
@@ -96,6 +100,56 @@
                         <article class="cv-timeline-entry"><h3>Bachelor of Applied Studies in Optometry</h3><p>Faculty of Sciences, University of Novi Sad</p></article>
                         <article class="cv-timeline-entry"><h3>Backend Developer</h3><p>ITMentorstvo — course and mentorship</p></article>
                     </div>
+                </section>
+            </div>
+        </div>
+    </article>
+
+    <article class="cv-sheet cv-sheet--a4 cv-project-page" aria-labelledby="projects-title">
+        <header class="cv-header">
+            <div class="cv-header-copy">
+                <p class="cv-kicker">CURRICULUM VITAE / PROJECTS</p>
+                <h2 class="cv-project-name">Siniša Glavaš</h2>
+                <p class="cv-role">Full Stack Developer</p>
+            </div>
+            <div class="cv-header-art" aria-hidden="true"><i></i><i></i><i></i></div>
+        </header>
+
+        <div class="cv-content">
+            <div class="cv-main-content">
+                <section class="cv-main-section" aria-labelledby="voltio-overview-heading">
+                    <div class="cv-section-title"><span><svg><use href="#cv-icon-briefcase"/></svg></span><h2 id="projects-title">Projects</h2></div>
+                    <article class="cv-project-overview">
+                        <h3 id="voltio-overview-heading">Voltio</h3>
+                        <p class="cv-project-category">E-commerce / Deployment</p>
+                        <p class="cv-profile-text">An e-commerce web application designed for product reservations, purchasing and order tracking.</p>
+                        <p class="cv-profile-text cv-project-description">Built with Laravel, MySQL and Redis, using a Docker-based development environment and a CI/CD pipeline for automated testing, application builds and deployment.</p>
+                        <div class="cv-project-links">
+                            <ul class="cv-tags" aria-label="Voltio technologies"><li>Laravel</li><li>Docker</li><li>CI/CD</li><li>MySQL</li><li>Redis</li></ul>
+                            <a class="cv-project-link" href="https://github.com/sinisaglavas/eCommerce" target="_blank" rel="noopener noreferrer"><svg><use href="#cv-icon-github"/></svg>github.com/sinisaglavas/eCommerce</a>
+                        </div>
+                        <div class="cv-project-detail-grid">
+                            <section aria-labelledby="features-heading">
+                                <h4 id="features-heading">Application Features</h4>
+                                <ul class="cv-project-list">
+                                    <li><strong>Shopping experience</strong><span>The project covers browsing product categories, reviewing item details and managing a cart before making a reservation or purchase.</span></li>
+                                    <li><strong>Customer accounts</strong><span>Registration, sign-in and purchase history bring the shopping journey together around an individual account.</span></li>
+                                    <li><strong>Access management</strong><span>Customer account access is separated from the dedicated administration area used to manage store operations.</span></li>
+                                    <li><strong>Order visibility</strong><span>Tracking covers status changes, payment progress, shipping information and delivery dates, giving customers a clearer picture of each purchase.</span></li>
+                                    <li><strong>Administration</strong><span>A dedicated admin panel provides a separate interface for managing the store.</span></li>
+                                </ul>
+                            </section>
+                            <section aria-labelledby="technology-heading">
+                                <h4 id="technology-heading">Technical Implementation</h4>
+                                <ul class="cv-project-list cv-technology-list">
+                                    <li><strong>Scheduled order handling (v1.0)</strong><span>This version includes an hourly task that marks orders left unpaid for more than 48 hours as payment failed, reducing the need for manual follow-up.</span></li>
+                                    <li><strong>Reproducible development</strong><span>Docker Compose brings together Nginx, PHP-FPM, MySQL and Redis, with separate workspace and migration services. Demo seeders provide a catalog of 84 products across six categories.</span></li>
+                                    <li><strong>Application structure</strong><span>Laravel organizes the catalog, cart, account, order and administration workflows into a complete e-commerce application.</span></li>
+                                    <li><strong>Automated quality checks</strong><span>Application tests run through a CI/CD pipeline as part of the development workflow.</span></li>
+                                </ul>
+                            </section>
+                        </div>
+                    </article>
                 </section>
             </div>
         </div>
