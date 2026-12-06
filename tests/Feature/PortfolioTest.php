@@ -59,7 +59,6 @@ class PortfolioTest extends TestCase
             ->assertSee('Contact')
             ->assertSee('Technologies')
             ->assertSee('Work Experience')
-            ->assertSee('CURRICULUM VITAE / PROJECTS')
             ->assertSee('Projects')
             ->assertSee('Voltio')
             ->assertSee('Technical Implementation')
@@ -74,6 +73,7 @@ class PortfolioTest extends TestCase
             ->assertSee('/en#home', false)
             ->assertSee('← Back')
             ->assertDontSee('Core Strengths')
+            ->assertDontSee('CURRICULUM VITAE')
             ->assertDontSee('Tomislav Nikolić')
             ->assertDontSee('<object', false);
     }

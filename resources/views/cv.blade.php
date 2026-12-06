@@ -33,7 +33,6 @@
     <article class="cv-sheet cv-sheet--a4" aria-labelledby="cv-name">
         <header class="cv-header">
             <div class="cv-header-copy">
-                <p class="cv-kicker">CURRICULUM VITAE</p>
                 <h1 id="cv-name">Siniša Glavaš</h1>
                 <p class="cv-role">Full Stack Developer</p>
             </div>
@@ -108,7 +107,6 @@
     <article class="cv-sheet cv-sheet--a4 cv-project-page" aria-labelledby="projects-title">
         <header class="cv-header">
             <div class="cv-header-copy">
-                <p class="cv-kicker">CURRICULUM VITAE / PROJECTS</p>
                 <h2 class="cv-project-name">Siniša Glavaš</h2>
                 <p class="cv-role">Full Stack Developer</p>
             </div>
