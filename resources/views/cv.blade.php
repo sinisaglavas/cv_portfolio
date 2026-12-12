@@ -6,7 +6,8 @@
     <meta name="description" content="CV of Siniša Glavaš, Full Stack Developer.">
     <title>Siniša Glavaš — Full Stack Developer</title>
     <link rel="icon" href="{{ asset('favicon.svg') }}" type="image/svg+xml">
-    <link rel="stylesheet" href="{{ asset('css/portfolio.css') }}?v=11">
+    <link rel="stylesheet" href="{{ asset('css/portfolio.css') }}?v=12">
+    <link rel="stylesheet" href="{{ asset('css/cv-print.css') }}?v=3" media="print">
     <script src="{{ asset('js/cv.js') }}?v=1" defer></script>
 </head>
 <body class="cv-body">
@@ -56,7 +57,7 @@
                 <section class="cv-side-section" aria-labelledby="technologies-heading">
                     <h2 id="technologies-heading">Technologies</h2>
                     <ul class="cv-tags" aria-label="Technologies">
-                        @foreach(['PHP', 'Laravel', 'MySQL', 'MongoDB', 'Redis', 'REST APIs', 'JavaScript', 'HTML', 'CSS', 'Bootstrap', 'Git', 'Docker', 'CI/CD'] as $technology)
+                        @foreach(['PHP', 'Laravel', 'MySQL', 'MongoDB', 'Redis', 'REST APIs', 'JavaScript', 'React.js', 'HTML', 'CSS', 'Bootstrap', 'Git', 'Docker', 'CI/CD'] as $technology)
                             <li>{{ $technology }}</li>
                         @endforeach
                     </ul>
@@ -79,16 +80,23 @@
                     <div class="cv-section-title"><span><svg><use href="#cv-icon-briefcase"/></svg></span><h2 id="experience-heading">Work Experience</h2></div>
                     <div class="cv-timeline">
                         <article class="cv-timeline-entry">
-                            <div class="cv-entry-heading"><div><h3>Backend Developer <span>· Unnamed client (startup)</span></h3><p>PHP 8, Laravel, MySQL, Redis, Git</p></div><time datetime="2025-11">Nov 2025 — Present</time></div>
-                            <p>Working part-time on a prompt marketplace platform, building Laravel and MySQL backend features that help users browse and manage prompts efficiently.</p>
+                            <div class="cv-entry-heading"><div><h3>Full-Stack Developer Intern <span>· Integracija</span></h3><p>Laravel, PHP, MySQL, Vanilla JavaScript, Docker, CI/CD, Git</p></div><time datetime="2026-05">May 2026 — Dec 2026</time></div>
+                            <p>Completed a mentored internship contributing to the development of a social networking and services platform for Balkan residents in Germany.</p>
+                            <ul class="cv-experience-list" aria-label="Key contributions">
+                                <li>Implemented features for the Forum module.</li>
+                                <li>Built an admin panel for platform management.</li>
+                                <li>Configured Docker-based development and CI/CD workflows.</li>
+                                <li>Implemented scheduled Laravel jobs for background tasks.</li>
+                                <li>Developed the News module and its AI-assisted news processing system.</li>
+                            </ul>
                         </article>
                         <article class="cv-timeline-entry">
                             <div class="cv-entry-heading"><div><h3>Backend Developer <span>· IspodHaube.com</span></h3><p>PHP 8, Laravel, MySQL, Redis, Git</p></div><time datetime="2025-05">May 2025 — Oct 2025</time></div>
                             <p>Contributed to backend development for a platform where vehicle enthusiasts publish reviews, start discussions and ask questions, supporting user-generated content and community interactions.</p>
                         </article>
                         <article class="cv-timeline-entry">
-                            <div class="cv-entry-heading"><div><h3>Optometrist <span>· Optika Kontaktologija Optometrija</span></h3><p>Optical retail and clinical operations</p></div><time datetime="2020-04">Apr 2020 — Present</time></div>
-                            <p>Manage optical retail and clinical operations while developing and maintaining internal systems for data and inventory management.</p>
+                            <div class="cv-entry-heading"><div><h3>Optometrist &amp; Business Systems Developer <span>· Optika Kontaktologija Optometrija</span></h3><p>Optometry, business operations, internal applications, data and inventory management</p></div><time datetime="2020-04">Apr 2020 — Present</time></div>
+                            <p>Work in a family-owned optical practice, combining optical retail and clinical responsibilities with the development and maintenance of internal applications that support business operations, inventory management, and data workflows.</p>
                         </article>
                     </div>
                 </section>
@@ -96,8 +104,12 @@
                 <section class="cv-main-section" aria-labelledby="education-heading">
                     <div class="cv-section-title"><span><svg><use href="#cv-icon-graduation"/></svg></span><h2 id="education-heading">Education</h2></div>
                     <div class="cv-timeline cv-education-timeline">
-                        <article class="cv-timeline-entry"><h3>Bachelor of Applied Studies in Optometry</h3><p>Faculty of Sciences, University of Novi Sad</p></article>
-                        <article class="cv-timeline-entry"><h3>Backend Developer</h3><p>ITMentorstvo — course and mentorship</p></article>
+                        <article class="cv-timeline-entry">
+                            <div class="cv-entry-heading"><div><h3>Bachelor of Applied Studies in Optometry</h3><p>Faculty of Sciences, University of Novi Sad</p></div><time>YYYY — YYYY</time></div>
+                        </article>
+                        <article class="cv-timeline-entry">
+                            <div class="cv-entry-heading"><div><h3>Full-Stack Web Development Program</h3><p>One-year education and mentorship program by ITMentorstvo, covering Laravel, TypeScript, React.js, MySQL, and Docker.</p></div><time>YYYY — YYYY</time></div>
+                        </article>
                     </div>
                 </section>
             </div>
