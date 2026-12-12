@@ -1,0 +1,218 @@
+@media print {
+    .cv-header {
+        padding:11mm 14mm 9mm;
+    }
+
+    .cv-header h1 {
+        font-size:37pt;
+    }
+
+    .cv-role {
+        font-size:13pt;
+    }
+
+    .cv-content {
+        grid-template-columns:60mm minmax(0,1fr);
+    }
+
+    .cv-sidebar {
+        padding:7mm 7mm 8mm;
+    }
+
+    .cv-main-content {
+        padding:8mm 10mm 9mm;
+    }
+
+    .cv-side-section {
+        padding-bottom:4.5mm;
+    }
+
+    .cv-side-section + .cv-side-section {
+        padding-top:4.5mm;
+    }
+
+    .cv-side-section h2 {
+        margin-bottom:2.7mm;
+        font-size:8.3pt;
+    }
+
+    .cv-contact-list {
+        gap:2.2mm;
+        font-size:7.8pt;
+    }
+
+    .cv-contact-list svg,
+    .cv-reference-link svg {
+        width:11px;
+        height:11px;
+    }
+
+    .cv-tags {
+        gap:1.3mm;
+    }
+
+    .cv-tags li {
+        padding:1mm 1.4mm;
+        font-size:8pt;
+    }
+
+    .cv-languages {
+        gap:2.7mm;
+    }
+
+    .cv-languages dt,
+    .cv-reference-name {
+        font-size:7.8pt;
+    }
+
+    .cv-languages dd,
+    .cv-reference-role,
+    .cv-reference-link {
+        font-size:8pt;
+    }
+
+    .cv-main-section + .cv-main-section {
+        margin-top:4.8mm;
+        padding-top:4.8mm;
+    }
+
+    .cv-section-title {
+        gap:2.2mm;
+        margin-bottom:3mm;
+    }
+
+    .cv-section-title > span {
+        width:20px;
+        height:20px;
+    }
+
+    .cv-section-title svg {
+        width:11px;
+        height:11px;
+    }
+
+    .cv-section-title h2 {
+        font-size:8.7pt;
+    }
+
+    .cv-profile-text,
+    .cv-timeline-entry > p {
+        font-size:8.1pt;
+        line-height:1.45;
+    }
+
+    .cv-timeline {
+        padding-left:5.5mm;
+    }
+
+    .cv-timeline-entry {
+        padding-bottom:3.5mm;
+    }
+
+    .cv-timeline-entry + .cv-timeline-entry {
+        padding-top:3.5mm;
+    }
+
+    .cv-entry-heading {
+        gap:1.5mm;
+        margin-bottom:1.5mm;
+    }
+
+    .cv-entry-heading h3,
+    .cv-education-timeline h3 {
+        font-size:8.5pt;
+    }
+
+    .cv-entry-heading p {
+        font-size:8pt;
+    }
+
+    .cv-entry-heading time {
+        padding:1mm 1.4mm;
+        font-size:8pt;
+    }
+
+    .cv-experience-list {
+        gap:.7mm;
+        margin-top:1.2mm;
+        font-size:8pt;
+        line-height:1.28;
+    }
+
+    .cv-project-page .cv-header {
+        padding:11mm 14mm 9mm;
+    }
+
+    .cv-project-page .cv-header .cv-project-name {
+        font-size:37pt;
+    }
+
+    .cv-project-page .cv-main-content {
+        padding:8mm 10mm 9mm;
+    }
+
+    .cv-project-overview h3 {
+        font-size:16pt;
+    }
+
+    .cv-project-category {
+        margin:1.6mm 0 2.4mm;
+        font-size:8pt;
+    }
+
+    .cv-project-description {
+        margin-top:2mm;
+    }
+
+    .cv-project-links {
+        gap:2.5mm;
+        margin-top:3.5mm;
+    }
+
+    .cv-project-links .cv-tags {
+        gap:1.5mm;
+    }
+
+    .cv-project-links .cv-tags li {
+        padding:1mm 1.4mm;
+        font-size:8pt;
+    }
+
+    .cv-project-links .cv-project-link {
+        font-size:8pt;
+    }
+
+    .cv-project-link svg {
+        width:12px;
+        height:12px;
+    }
+
+    .cv-project-detail-grid {
+        gap:4mm;
+        margin-top:4mm;
+        padding-top:4mm;
+    }
+
+    .cv-project-detail-grid section + section {
+        padding-left:4mm;
+    }
+
+    .cv-project-detail-grid h4 {
+        margin-bottom:2mm;
+        font-size:8pt;
+    }
+
+    .cv-project-detail-grid .cv-project-list li {
+        padding-bottom:1.8mm;
+        font-size:8pt;
+        line-height:1.28;
+    }
+
+    .cv-project-detail-grid .cv-project-list li + li {
+        padding-top:1.8mm;
+    }
+
+    .cv-project-detail-grid .cv-project-list strong {
+        font-size:8pt;
+    }
+}
