@@ -108,7 +108,7 @@
                             <div class="cv-entry-heading"><div><h3>Bachelor of Applied Studies in Optometry</h3><p>Faculty of Sciences, University of Novi Sad</p></div><time>2010 — 2018</time></div>
                         </article>
                         <article class="cv-timeline-entry">
-                            <div class="cv-entry-heading"><div><h3>Full-Stack Web Development Program</h3><p>One-year education and mentorship program by ITMentorstvo, covering Laravel, TypeScript, React.js, MySQL, and Docker.</p></div><time>2025 — Present</time></div>
+                            <div class="cv-entry-heading"><div><h3>Full-Stack Web Development Program</h3><p>One-year education and mentorship program by ITMentorstvo, covering Laravel, TypeScript, React.js, MySQL, and Docker.</p></div><time>May 2025 — Present</time></div>
                         </article>
                     </div>
                 </section>
