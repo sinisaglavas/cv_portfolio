@@ -57,7 +57,7 @@
                 <section class="cv-side-section" aria-labelledby="technologies-heading">
                     <h2 id="technologies-heading">Technologies</h2>
                     <ul class="cv-tags" aria-label="Technologies">
-                        @foreach(['PHP', 'Laravel', 'MySQL', 'MongoDB', 'Redis', 'REST APIs', 'JavaScript', 'HTML', 'CSS', 'Bootstrap', 'Git', 'Docker', 'CI/CD'] as $technology)
+                        @foreach(['PHP', 'Laravel', 'MySQL', 'MongoDB', 'Redis', 'REST APIs', 'JavaScript', 'React.js', 'HTML', 'CSS', 'Bootstrap', 'Git', 'Docker', 'CI/CD'] as $technology)
                             <li>{{ $technology }}</li>
                         @endforeach
                     </ul>
