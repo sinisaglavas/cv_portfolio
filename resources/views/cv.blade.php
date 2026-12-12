@@ -105,10 +105,10 @@
                     <div class="cv-section-title"><span><svg><use href="#cv-icon-graduation"/></svg></span><h2 id="education-heading">Education</h2></div>
                     <div class="cv-timeline cv-education-timeline">
                         <article class="cv-timeline-entry">
-                            <div class="cv-entry-heading"><div><h3>Bachelor of Applied Studies in Optometry</h3><p>Faculty of Sciences, University of Novi Sad</p></div><time>YYYY — YYYY</time></div>
+                            <div class="cv-entry-heading"><div><h3>Bachelor of Applied Studies in Optometry</h3><p>Faculty of Sciences, University of Novi Sad</p></div><time>2010 — 2018</time></div>
                         </article>
                         <article class="cv-timeline-entry">
-                            <div class="cv-entry-heading"><div><h3>Full-Stack Web Development Program</h3><p>One-year education and mentorship program by ITMentorstvo, covering Laravel, TypeScript, React.js, MySQL, and Docker.</p></div><time>YYYY — YYYY</time></div>
+                            <div class="cv-entry-heading"><div><h3>Full-Stack Web Development Program</h3><p>One-year education and mentorship program by ITMentorstvo, covering Laravel, TypeScript, React.js, MySQL, and Docker.</p></div><time>2025 — Present</time></div>
                         </article>
                     </div>
                 </section>
